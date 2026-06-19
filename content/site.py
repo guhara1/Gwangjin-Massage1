@@ -1,10 +1,18 @@
 # 사이트 공통 설정
 # 배포 도메인 확정 후 BASE_URL 을 실제 도메인으로 변경하세요.
-BASE_URL = "https://www.barogo-gwanak.example.com"
+BASE_URL = "https://gwangjin-massage1.pages.dev"
 
 BRAND = "바로GO"
 PHONE = "0508-202-4719"
 PHONE_DISPLAY = "0508-202-4719"
+
+# 사이트 한 줄 소개 (RSS 채널 설명 등에 사용)
+SITE_DESC = "관악구 전지역 방문 출장마사지·홈타이 예약 안내 — 바로GO"
+
+# IndexNow 키 — 빙·네이버 즉시 색인 통보에 사용.
+# 빌드 시 루트에 "{INDEXNOW_KEY}.txt" 파일이 생성되어
+# https://<도메인>/{INDEXNOW_KEY}.txt 로 서빙된다.
+INDEXNOW_KEY = "97d6827480e74dafae974d04f74a24c12a59f00938934cd9958e280ad332a1e8"
 
 # 상단 메뉴 — 하위 메뉴에는 키워드를 반복하지 않고 지역명·역명만 표시한다.
 NAV = [

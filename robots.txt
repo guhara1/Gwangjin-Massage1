@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.barogo-gwanak.example.com/sitemap.xml
+Sitemap: https://gwangjin-massage1.pages.dev/sitemap.xml
+Sitemap: https://gwangjin-massage1.pages.dev/rss.xml

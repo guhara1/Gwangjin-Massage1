@@ -1,0 +1,4 @@
+# tools/indexnow.py 는 의존성이 없습니다(표준 라이브러리만 사용).
+# 아래는 tools/google_indexing.py (선택) 전용 의존성입니다.
+google-auth>=2.0
+requests>=2.20
