@@ -551,12 +551,24 @@ th { background: var(--panel-2); color: var(--gold-soft); font-family: var(--ser
 }
 .footer-copy { font-size: 0.78rem; opacity: 0.75; margin: 0; }
 .footer-note { font-size: 0.76rem; opacity: 0.55; margin: 0; }
-.footer-made {
-  font-size: 0.76rem; color: var(--text-dim);
-  border: 1px solid var(--line); border-radius: 16px;
-  padding: 4px 14px; white-space: nowrap; transition: 0.15s;
+/* 오렌지 텔레그램 버튼 — 제작·제휴 문의 */
+.footer-contact-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+.footer-tg-btn {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 0.82rem; font-weight: 700; letter-spacing: 0.02em;
+  color: #1a1004; white-space: nowrap;
+  background: linear-gradient(135deg, #ffa24d 0%, #ff7a18 50%, #f2640a 100%);
+  border: 1px solid rgba(255, 138, 61, 0.5); border-radius: 22px;
+  padding: 9px 20px; transition: 0.15s;
+  box-shadow: 0 6px 18px rgba(242, 100, 10, 0.32);
 }
-.footer-made:hover { color: var(--gold-soft); border-color: var(--line-gold); }
+.footer-tg-btn:hover {
+  color: #1a1004; filter: brightness(1.06); transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(242, 100, 10, 0.42);
+}
+.footer-tg-btn .tg-ico {
+  display: inline-flex; font-size: 0.9rem; transform: rotate(-12deg);
+}
 
 @media (max-width: 920px) {
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 28px; padding-top: 36px; }
